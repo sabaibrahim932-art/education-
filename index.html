@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكاديمية النوابغ للتميز</title>
+<meta name="description" content="أكاديمية النوابغ للتميز: التميز والانضباط والنهوض لغد مشرق. رياض أطفال، ابتدائي، متوسط، ثانوي.">
+<link rel="icon" href="logo.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* غيّر ألوان الموقع من هنا لتطابق الشعار */
+:root{--primary:#0f3d5e;--primary-dark:#0a2a42;--accent:#d4a017;--soft:#f3f6f9;--ink:#1b2733}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Cairo',sans-serif;color:var(--ink);background:#fff}
+.bg-p{background:var(--primary)}.bg-pd{background:var(--primary-dark)}.bg-a{background:var(--accent)}
+.text-p{color:var(--primary)}.text-a{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#1b1500;font-weight:700;padding:.65rem 1.5rem;border-radius:.5rem;transition:filter .2s}
+.btn:hover{filter:brightness(1.08)}
+.card{background:#fff;border:1px solid #dfe6ec;border-radius:.75rem}
+.nav a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<!-- الشريط العلوي -->
+<div class="bg-pd text-white text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between gap-3">
+    <a href="tel:0915705956" class="font-semibold" dir="ltr">0915705956</a>
+    <a href="#contact" class="btn !py-1 !px-4 text-sm">سجّل الآن</a>
+  </div>
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-white shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار أكاديمية النوابغ" class="h-11 w-auto">
+      <span class="font-black text-p text-lg">أكاديمية النوابغ للتميز</span>
+    </a>
+    <nav class="nav hidden md:flex items-center gap-6 font-semibold">
+      <a href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#why">لماذا نحن</a><a href="#news">الأخبار</a><a href="#contact">التواصل</a>
+      <a href="#contact" class="btn !py-2">التسجيل والقبول</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2" aria-label="القائمة" aria-expanded="false">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h20M3 13h20M3 20h20"/></svg>
+    </button>
+  </div>
+  <nav id="mobileNav" class="nav hidden md:hidden border-t bg-white px-4 py-3 flex-col gap-3 font-semibold">
+    <a href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#why">لماذا نحن</a><a href="#news">الأخبار</a><a href="#contact">التواصل</a>
+    <a href="#contact" class="btn text-center">التسجيل والقبول</a>
+  </nav>
+</header>
+
+<!-- البانر -->
+<section id="home" class="bg-p text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-10" style="background:repeating-linear-gradient(135deg,#fff 0 2px,transparent 2px 28px)"></div>
+  <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-black leading-tight">التميز والانضباط<br>والنهوض لغد مشرق</h1>
+      <p class="mt-5 text-lg text-white/85 max-w-md">أكاديمية النوابغ للتميز: بيئة تعليمية تبني شخصية الطالب وتصقل موهبته منذ الروضة حتى الثانوية.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#contact" class="btn">سجّل الآن</a>
+        <a href="#stages" class="px-6 py-2.5 rounded-lg border border-white/50 font-semibold hover:bg-white/10">المراحل الدراسية</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <div class="w-56 h-56 md:w-72 md:h-72 rounded-full bg-white flex items-center justify-center border-8 border-[var(--accent)]">
+        <img src="logo.png" alt="شعار الأكاديمية" class="w-3/4 h-3/4 object-contain">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- المراحل -->
+<section id="stages" class="py-16 bg-[var(--soft)]">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-p text-center">المراحل الدراسية</h2>
+    <p class="text-center mt-2 text-slate-600">مسار متكامل يرافق الطالب في كل مرحلة</p>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5" id="stageGrid"></div>
+  </div>
+</section>
+
+<!-- لماذا مدرستنا -->
+<section id="why" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-p text-center">لماذا أكاديمية النوابغ؟</h2>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="bg-p text-white py-12">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+    <div><div class="text-5xl font-black text-a"><span class="count" data-to="1000">0</span>+</div><div class="mt-1 font-semibold">طالب وطالبة</div></div>
+    <div><div class="text-5xl font-black text-a"><span class="count" data-to="150">0</span></div><div class="mt-1 font-semibold">معلم ومعلمة</div></div>
+    <div><div class="text-5xl font-black text-a"><span class="count" data-to="95">0</span>%</div><div class="mt-1 font-semibold">نسبة النجاح</div></div>
+  </div>
+</section>
+
+<!-- الأخبار -->
+<section id="news" class="py-16 bg-[var(--soft)]">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-p text-center">أخبار وأنشطة المدرسة</h2>
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <article class="card overflow-hidden"><div class="h-36 bg-p flex items-center justify-center text-5xl">🏆</div><div class="p-5"><h3 class="font-bold text-lg text-p">تكريم الطلاب المتفوقين</h3><p class="mt-2 text-slate-600 text-sm leading-7">احتفلت الأكاديمية بتكريم الطلاب المتفوقين في حفل ضم أولياء الأمور والهيئة التعليمية.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 bg-a flex items-center justify-center text-5xl">🔬</div><div class="p-5"><h3 class="font-bold text-lg text-p">معرض العلوم السنوي</h3><p class="mt-2 text-slate-600 text-sm leading-7">عرض الطلاب مشاريعهم العلمية وتجاربهم أمام لجنة من المعلمين والزوار.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 bg-pd flex items-center justify-center text-5xl">⚽</div><div class="p-5"><h3 class="font-bold text-lg text-p">الدوري الرياضي بين الصفوف</h3><p class="mt-2 text-slate-600 text-sm leading-7">انطلقت منافسات الدوري الرياضي لتعزيز روح الفريق والانضباط بين الطلاب.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل والتسجيل -->
+<section id="contact" class="py-16">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+    <div>
+      <h2 class="text-3xl font-black text-p">التسجيل والقبول</h2>
+      <p class="mt-3 text-slate-600 leading-8">أرسل بيانات الطالب وسنتواصل معك لإكمال إجراءات التسجيل.</p>
+      <div class="mt-6 grid gap-3" id="regForm">
+        <input id="fName" class="card px-4 py-3" placeholder="اسم ولي الأمر" aria-label="اسم ولي الأمر">
+        <input id="fStudent" class="card px-4 py-3" placeholder="اسم الطالب" aria-label="اسم الطالب">
+        <select id="fStage" class="card px-4 py-3" aria-label="المرحلة الدراسية">
+          <option>الروضة</option><option>الابتدائي</option><option>المتوسط</option><option>الثانوي</option>
+        </select>
+        <button id="sendWa" class="btn text-center">أرسل عبر واتساب</button>
+      </div>
+      <p class="mt-5 font-semibold">للتواصل: <a href="tel:0915705956" class="text-p" dir="ltr">0915705956</a></p>
+    </div>
+    <div class="card overflow-hidden min-h-[320px]">
+      <iframe title="موقع الأكاديمية" class="w-full h-full min-h-[320px]" loading="lazy"
+        src="https://www.google.com/maps?q=%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8%D8%BA&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer class="bg-pd text-white">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-3 gap-8">
+    <div>
+      <img src="logo.png" alt="شعار أكاديمية النوابغ" class="h-14 w-auto bg-white rounded p-1">
+      <p class="mt-3 text-white/80 text-sm leading-7">التميز والانضباط والنهوض لغد مشرق.</p>
+    </div>
+    <div class="nav grid gap-2 text-sm content-start">
+      <a href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#why">لماذا نحن</a><a href="#news">الأخبار</a>
+    </div>
+    <div class="text-sm grid gap-2 content-start">
+      <span>الهاتف: <a href="tel:0915705956" dir="ltr">0915705956</a></span>
+      <a href="#contact" class="btn text-center">التسجيل والقبول</a>
+    </div>
+  </div>
+  <div class="border-t border-white/15 text-center text-xs py-4 text-white/70">© <span id="yr"></span> أكاديمية النوابغ للتميز. جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+// رمز الدولة لرقم الواتساب (غيّره حسب بلدك، مثل 218 أو 249)
+const COUNTRY_CODE = "218";
+const PHONE_LOCAL = "0915705956";
+const waNumber = COUNTRY_CODE + PHONE_LOCAL.replace(/^0/, "");
+
+const stages = [
+  ["🧸","الروضة","بداية آمنة وممتعة تنمّي المهارات الأولى بالتعلم باللعب."],
+  ["📘","الابتدائي","تأسيس قوي في القراءة والحساب والقيم."],
+  ["🧪","المتوسط","تعميق المعرفة وتنمية التفكير والمهارات العلمية."],
+  ["🎓","الثانوي","إعداد أكاديمي يؤهل الطالب للجامعة وسوق العمل."]
+];
+const why = [
+  ["👩‍🏫","هيئة تعليمية متميزة","معلمون مؤهلون يتابعون كل طالب."],
+  ["📏","انضباط وقيم","بيئة منظمة تعزز الالتزام وحسن الخلق."],
+  ["💻","وسائل تعليمية حديثة","قاعات ومختبرات تدعم الفهم والتطبيق."],
+  ["🤝","شراكة مع الأسرة","تواصل مستمر مع ولي الأمر حول مستوى ابنه."],
+  ["⚽","أنشطة متنوعة","رياضة وفنون ومسابقات تصقل المواهب."],
+  ["🛡️","بيئة آمنة","رعاية وإشراف يطمئنان الأسرة."]
+];
+document.getElementById("stageGrid").innerHTML = stages.map(s =>
+  `<div class="card p-6 text-center"><div class="text-4xl">${s[0]}</div><h3 class="mt-3 font-bold text-xl text-p">${s[1]}</h3><p class="mt-2 text-sm text-slate-600 leading-7">${s[2]}</p></div>`).join("");
+document.getElementById("whyGrid").innerHTML = why.map(w =>
+  `<div class="card p-6 flex gap-4"><div class="text-3xl shrink-0">${w[0]}</div><div><h3 class="font-bold text-p">${w[1]}</h3><p class="mt-1 text-sm text-slate-600 leading-7">${w[2]}</p></div></div>`).join("");
+
+// القائمة في الهاتف
+const mb = document.getElementById("menuBtn"), mn = document.getElementById("mobileNav");
+mb.onclick = () => { const o = mn.classList.toggle("hidden"); mn.classList.toggle("flex", !o); mb.setAttribute("aria-expanded", String(!o)); };
+mn.querySelectorAll("a").forEach(a => a.onclick = () => { mn.classList.add("hidden"); mn.classList.remove("flex"); });
+
+// واتساب
+document.getElementById("sendWa").onclick = () => {
+  const t = `السلام عليكم، أرغب بالتسجيل في أكاديمية النوابغ.%0Aولي الأمر: ${encodeURIComponent(fName.value)}%0Aالطالب: ${encodeURIComponent(fStudent.value)}%0Aالمرحلة: ${encodeURIComponent(fStage.value)}`;
+  window.open(`https://wa.me/${waNumber}?text=${t}`, "_blank");
+};
+
+// عدّاد الإحصائيات
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; io.unobserve(e.target);
+  const to = +e.target.dataset.to, t0 = performance.now();
+  const step = n => { const p = Math.min((n - t0) / 1200, 1); e.target.textContent = Math.round(to * p); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}), { threshold: .6 });
+document.querySelectorAll(".count").forEach(c => io.observe(c));
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
